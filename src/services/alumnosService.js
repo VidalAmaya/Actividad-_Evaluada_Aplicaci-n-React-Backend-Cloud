@@ -2,7 +2,7 @@ import { api } from '../api/axiosConfig.js';
 
 export const obtenerAlumnos = async () => {
   const response = await api.get('/alumnos');
-
+console.log('obtener alumnos' ,response)
   return response.data;
 };
 

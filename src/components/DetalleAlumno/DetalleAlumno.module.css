@@ -1,0 +1,83 @@
+/* DetalleAlumno.module.css */
+
+/* --- Enfoque Mobile-First (Base para Celulares) --- */
+.container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 100%;
+  margin: 1rem auto;
+  box-sizing: border-box;
+}
+
+.title {
+  color: #1f2937;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #3b82f6;
+  letter-spacing: -0.01em;
+}
+
+.infoText {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0.75rem 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #f3f4f6;
+}
+
+.closeButton {
+  width: 100%;
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-top: 1.5rem;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.2);
+}
+
+.closeButton:hover {
+  background-color: #dc2626;
+}
+
+.closeButton:active {
+  transform: scale(0.98);
+}
+
+/* --- Vista Responsiva para Tabletas y Escritorio --- */
+@media (min-width: 768px) {
+  .container {
+    max-width: 500px;
+    padding: 2rem;
+    margin: 2rem auto;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .infoText {
+    font-size: 1.05rem;
+    margin: 1rem 0;
+  }
+
+  .closeButton {
+    width: auto;
+    float: right;
+    padding: 0.6rem 1.5rem;
+    margin-top: 1rem;
+  }
+}

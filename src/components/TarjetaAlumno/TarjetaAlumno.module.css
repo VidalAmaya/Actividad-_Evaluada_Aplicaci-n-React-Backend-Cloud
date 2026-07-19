@@ -1,0 +1,30 @@
+.tarjeta {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.nombre {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.estadoActivo {
+  color: red;
+  font-weight: 600;
+}
+
+.estadoInactivo {
+  color: green;
+  font-weight: 600;
+}
+/* Efecto clic general */
+.card-actions button:active {
+  transform: scale(0.96);
+}
+/* --- Botón Editar (Principal - Azul) --- */
+.btn-primary {
+  background-color: #3b82f6;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.15);
+}

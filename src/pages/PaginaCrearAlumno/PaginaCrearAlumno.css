@@ -1,0 +1,43 @@
+/* PaginaCrearAlumno.css */
+
+/* Contenedor principal que envuelve toda la página */
+.pagina-contenedor {
+  min-height: 100vh;
+  background-color: #f3f4f6; /* Fondo gris claro ultra moderno para que resalte el formulario */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* El área de contenido debajo del encabezado azul */
+.contenido-crear {
+  flex: 1;
+  padding: 1rem;
+  display: flex;
+  align-items: center; /* Centra el formulario verticalmente si hay espacio */
+  justify-content: center; /* Centra el formulario horizontalmente */
+}
+
+/* Animación sutil de entrada para el formulario */
+.contenido-crear > div {
+  animation: fadeIn 0.4s ease-out;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ajustes para pantallas grandes (Tabletas y Computadoras) */
+@media (min-width: 768px) {
+  .contenido-crear {
+    padding: 3rem 2rem;
+  }
+}

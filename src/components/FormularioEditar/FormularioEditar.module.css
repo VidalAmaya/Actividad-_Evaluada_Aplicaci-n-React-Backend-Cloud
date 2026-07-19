@@ -1,0 +1,141 @@
+/* FormularioEditar.module.css */
+
+/* --- Enfoque Mobile-First (Base para Celulares) --- */
+.container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 100%;
+  margin: 1rem auto;
+  box-sizing: border-box;
+}
+
+.title {
+  color: #1f2937;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #3b82f6;
+  letter-spacing: -0.01em;
+}
+
+.formGroup {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  color: #4b5563;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #1f2937;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  background-color: #ffffff;
+}
+
+/* Mensajes de error de validación */
+.errorText {
+  color: #ef4444;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0 0;
+  font-weight: 500;
+}
+
+/* Contenedor de los botones */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.submitButton {
+  width: 100%;
+  background-color: #10b981; /* Verde moderno */
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+}
+
+.submitButton:hover {
+  background-color: #059669;
+}
+
+.submitButton:active {
+  transform: scale(0.98);
+}
+
+.cancelButton {
+  width: 100%;
+  background-color: #f3f4f6; /* Gris claro */
+  color: #4b5563;
+  border: 1px solid #d1d5db;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cancelButton:hover {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+/* --- Vista Responsiva para Tabletas y Escritorio --- */
+@media (min-width: 768px) {
+  .container {
+    max-width: 600px;
+    padding: 2.5rem;
+    margin: 2rem auto;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  /* Los botones se colocan uno al lado del otro a la derecha */
+  .actions {
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 1rem;
+  }
+
+  .submitButton,
+  .cancelButton {
+    width: auto;
+    padding: 0.65rem 1.75rem;
+  }
+}

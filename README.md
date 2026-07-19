@@ -1,16 +1,21 @@
 # React + Vite
+# Prof. Vidal Antonio Amaya /MODULO7/ KODIGO
+# 🏫 Sistema de Control de Alumnos - Instituto Nacional Cornelio Azrnón Sierra
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+¡Bienvenido al sistema de gestión académica! Esta aplicación web permite administrar de forma rápida, moderna y eficiente el registro, actualización y estado de matrícula de los alumnos de la institución.
+---
+## ✨ Características Principales
+*   **Listado Dinámico:** Visualización limpia de alumnos mediante tarjetas de información con paginación integrada.
+*   **Buscador en Tiempo Real:** Filtrado inmediato de estudiantes por nombre.
+*   **Gestión Completa (CRUD):**
+    *   Registrar nuevos alumnos con validación de campos.
+    *   Editar información existente.
+    *   Visualizar detalles específicos por alumno.
+    *   Desactivar matrículas de forma segura y eliminación de registros.
+*   **Diseño Moderno e Institucional:** Interfaz limpia utilizando CSS Modules, con enfoque responsivo (*mobile-first*).
+---
+## 🛠️ Tecnologías Utilizadas
+*   **Frontend:** React.js (JavaScript / JSX)
+*   **Estilos:** CSS Modules / Vanilla CSS (Diseño personalizado moderno, sin frameworks pesados)
+*   **Herramienta de Construcción:** Vite (o Create React App, según uses)
+*   **Gestión de Estado:** Hooks nativos de React (`useState`, `useEffect`)
